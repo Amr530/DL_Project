@@ -53,7 +53,7 @@ def build_input(text, paradigm="dir", label_context="excl",
 
 
 def build_eval_input(text, paradigm="dir",
-                     model_type="encoder", projection="lab"):"
+                     model_type="encoder", projection="lab"):
     return build_input(
         text, paradigm=paradigm, label_context="excl",
         label_id=None, is_training=False,
