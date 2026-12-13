@@ -1,0 +1,54 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "architecture": "decoder",
+  "experiment": "exp06_voc_dir_incl",
+  "projection": "voc",
+  "paradigm": "dir",
+  "label_context": "incl",
+  "seed": 42,
+  "lora": {
+    "r": 8,
+    "alpha": 32,
+    "dropout": 0.1,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "modules_to_save": null,
+    "task_type": "causal_lm"
+  },
+  "training": {
+    "epochs": 10,
+    "batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.0,
+    "gradient_accumulation_steps": 1,
+    "max_grad_norm": 1.0,
+    "fp16": true,
+    "num_workers": 2,
+    "logging_steps": 50,
+    "save_checkpoints_per_epoch": 2
+  },
+  "preprocessing": {
+    "train": {
+      "before": 15923,
+      "dropped_empty": 0,
+      "dropped_leakage": 0,
+      "dropped_conflict": 0,
+      "dropped_duplicate": 0,
+      "after": 15923
+    },
+    "validation": {
+      "before": 2000,
+      "dropped_empty": 0,
+      "after": 2000
+    },
+    "test": {
+      "before": 2000,
+      "dropped_empty": 0,
+      "after": 2000
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "training_config": {
+    "epochs": 10,
+    "batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.0,
+    "gradient_accumulation_steps": 1,
+    "max_grad_norm": 1.0,
+    "fp16": true,
+    "num_workers": 2,
+    "logging_steps": 50,
+    "save_checkpoints_per_epoch": 2
+  },
+  "best_validation_macro_f1": 0.9171494262122325,
+  "global_step": 19910
+}

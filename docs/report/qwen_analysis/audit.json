@@ -1,0 +1,86 @@
+{
+  "runs_verified": 8,
+  "total_epochs": 80,
+  "total_checkpoint_metrics": 160,
+  "dataset": {
+    "train": {
+      "samples": 15923,
+      "supports": [
+        4661,
+        5340,
+        1283,
+        2152,
+        1923,
+        564
+      ],
+      "duplicate_rows": 0,
+      "conflicting_duplicate_texts": 0,
+      "sha256": "cb1d037f4e7c9af18373e05b108076f692374d014ea0d4131c81f689bb32412b"
+    },
+    "validation": {
+      "samples": 2000,
+      "supports": [
+        550,
+        704,
+        178,
+        275,
+        212,
+        81
+      ],
+      "duplicate_rows": 2,
+      "conflicting_duplicate_texts": 2,
+      "sha256": "7e921cf0b061fe2cfa39b07560c6216ae27c02fbd55b0500b216c7bf45b6edc8"
+    },
+    "test": {
+      "samples": 2000,
+      "supports": [
+        581,
+        695,
+        159,
+        275,
+        224,
+        66
+      ],
+      "duplicate_rows": 0,
+      "conflicting_duplicate_texts": 0,
+      "sha256": "07ab219f591796c87b5c78d393aa5e9880ef82fd6f11d11095b9bbedc0498c96"
+    }
+  },
+  "overlaps": {
+    "train_validation": {
+      "shared_texts": 0,
+      "conflicting_labels": 0
+    },
+    "train_test": {
+      "shared_texts": 0,
+      "conflicting_labels": 0
+    },
+    "validation_test": {
+      "shared_texts": 3,
+      "conflicting_labels": 3
+    }
+  },
+  "vocabulary_pairs": [
+    {
+      "pair": [
+        "exp05_voc_dir_excl",
+        "exp06_voc_dir_incl"
+      ],
+      "test_metrics_equal": true,
+      "histories_equal": true,
+      "checkpoint_metrics_equal": true,
+      "best_metrics_equal": true
+    },
+    {
+      "pair": [
+        "exp07_voc_inst_excl",
+        "exp08_voc_inst_incl"
+      ],
+      "test_metrics_equal": true,
+      "histories_equal": true,
+      "checkpoint_metrics_equal": true,
+      "best_metrics_equal": true
+    }
+  ],
+  "scope": "Saved metrics and dataset only; no inference or model-weight verification."
+}

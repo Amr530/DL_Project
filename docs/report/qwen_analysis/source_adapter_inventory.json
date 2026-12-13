@@ -1,0 +1,42 @@
+[
+  {
+    "file": "DL_Project-main/results/qwen/exp02_lab_dir_incl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 273982352,
+    "crc32": 3376291568
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp01_lab_dir_excl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 273982352,
+    "crc32": 289093923
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp03_lab_inst_excl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 273982352,
+    "crc32": 1915996932
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp04_lab_inst_incl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 273982352,
+    "crc32": 1426392262
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp05_voc_dir_excl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 545746336,
+    "crc32": 2976503255
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp06_voc_dir_incl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 545746336,
+    "crc32": 2976503255
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp07_voc_inst_excl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 545746336,
+    "crc32": 1772754511
+  },
+  {
+    "file": "DL_Project-main/results/qwen/exp08_voc_inst_incl/seed_42/best_adapter/adapter_model.safetensors",
+    "size_bytes": 545746336,
+    "crc32": 1772754511
+  }
+]
