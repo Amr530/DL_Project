@@ -1,0 +1,145 @@
+{
+  "accuracy": 0.167,
+  "macro_f1": 0.10296699860489729,
+  "micro_f1": 0.167,
+  "confusion_matrix": [
+    [
+      200,
+      0,
+      317,
+      0,
+      33,
+      0
+    ],
+    [
+      286,
+      0,
+      377,
+      1,
+      36,
+      4
+    ],
+    [
+      61,
+      1,
+      111,
+      0,
+      5,
+      0
+    ],
+    [
+      83,
+      0,
+      167,
+      0,
+      23,
+      2
+    ],
+    [
+      69,
+      0,
+      118,
+      0,
+      23,
+      2
+    ],
+    [
+      31,
+      0,
+      44,
+      0,
+      6,
+      0
+    ]
+  ],
+  "per_class": {
+    "sadness": {
+      "precision": 0.273972602739726,
+      "recall": 0.36363636363636365,
+      "f1": 0.3125,
+      "support": 550
+    },
+    "joy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 704
+    },
+    "love": {
+      "precision": 0.09788359788359788,
+      "recall": 0.6235955056179775,
+      "f1": 0.16920731707317074,
+      "support": 178
+    },
+    "anger": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 275
+    },
+    "fear": {
+      "precision": 0.18253968253968253,
+      "recall": 0.10849056603773585,
+      "f1": 0.13609467455621302,
+      "support": 212
+    },
+    "surprise": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 81
+    }
+  },
+  "classification_report": {
+    "sadness": {
+      "precision": 0.273972602739726,
+      "recall": 0.36363636363636365,
+      "f1-score": 0.3125,
+      "support": 550.0
+    },
+    "joy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 704.0
+    },
+    "love": {
+      "precision": 0.09788359788359788,
+      "recall": 0.6235955056179775,
+      "f1-score": 0.16920731707317074,
+      "support": 178.0
+    },
+    "anger": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 275.0
+    },
+    "fear": {
+      "precision": 0.18253968253968253,
+      "recall": 0.10849056603773585,
+      "f1-score": 0.13609467455621302,
+      "support": 212.0
+    },
+    "surprise": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 81.0
+    },
+    "accuracy": 0.167,
+    "macro avg": {
+      "precision": 0.09239931386050108,
+      "recall": 0.1826204058820128,
+      "f1-score": 0.10296699860489729,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.1034033123142712,
+      "recall": 0.167,
+      "f1-score": 0.11542298672247078,
+      "support": 2000.0
+    }
+  },
+  "loss": 7.129079513549804
+}
