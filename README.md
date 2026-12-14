@@ -90,8 +90,3 @@ python scripts/plot_results.py
 | 07 Voc / Inst / Excl | 93.00 | 88.20 |
 | 08 Voc / Inst / Incl | 93.00 | 88.20 |
 
-## Known issue (remove this section once fixed)
-
-`scripts/train.py` imports `load_decoder_sequence_classifier`, which is missing from
-`src/models/decoder.py`, and passes `label_context` and `is_training` to `DecoderDataset`,
-which does not accept them. Training does not run until these files are updated.
