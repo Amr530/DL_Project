@@ -1,0 +1,19 @@
+# Qwen LoRA pipeline (versions used for the reported runs)
+# torch was 2.14.1 on Colab (exp 01-02) and 2.11.0 on Kaggle (exp 03-08)
+torch>=2.11
+transformers==4.46.2
+peft==0.13.2
+accelerate==1.1.1
+datasets==3.1.0
+PyYAML
+numpy
+pandas
+matplotlib
+
+# LSTM baseline (notebooks/LSTM_Model.ipynb)
+tensorflow
+scikit-learn
+seaborn
+
+# Running the notebooks locally
+jupyter
